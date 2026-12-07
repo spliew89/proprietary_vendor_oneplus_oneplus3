@@ -23,7 +23,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/oneplus3/proprietary/vendor/bin/hw/vendor.qti.hardware.perf@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.qti.hardware.perf@1.0-service \
     vendor/oneplus/oneplus3/proprietary/vendor/bin/hw/vendor.qti.hardware.soter@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.qti.hardware.soter@1.0-service \
     vendor/oneplus/oneplus3/proprietary/vendor/bin/mm-pp-dpps:$(TARGET_COPY_OUT_VENDOR)/bin/mm-pp-dpps \
-    vendor/oneplus/oneplus3/proprietary/vendor/bin/mm-qcamera-daemon:$(TARGET_COPY_OUT_VENDOR)/bin/mm-qcamera-daemon \
     vendor/oneplus/oneplus3/proprietary/vendor/bin/msm_irqbalance:$(TARGET_COPY_OUT_VENDOR)/bin/msm_irqbalance \
     vendor/oneplus/oneplus3/proprietary/vendor/bin/port-bridge:$(TARGET_COPY_OUT_VENDOR)/bin/port-bridge \
     vendor/oneplus/oneplus3/proprietary/vendor/bin/power_off_alarm:$(TARGET_COPY_OUT_VENDOR)/bin/power_off_alarm \
@@ -41,13 +40,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/acdbdata/MTP/MTP_Hdmi_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_Hdmi_cal.acdb \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/acdbdata/MTP/MTP_Headset_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_Headset_cal.acdb \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/acdbdata/MTP/MTP_Speaker_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_Speaker_cal.acdb \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/camera_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/camera_config.xml \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/csidtg_camera.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/csidtg_camera.xml \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/csidtg_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/csidtg_chromatix.xml \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/imx179_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/imx179_chromatix.xml \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/imx298_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/imx298_chromatix.xml \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/s5k3p8_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/s5k3p8_chromatix.xml \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/s5k3p8sp_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/s5k3p8sp_chromatix.xml \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/fsync_db.config:$(TARGET_COPY_OUT_VENDOR)/etc/fsync_db.config \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.0-service-qti.rc \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/init/android.hardware.drm@1.1-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.1-service.widevine.rc \
@@ -64,14 +56,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/init/vendor.qti.rmt_storage.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.rmt_storage.rc \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/init/vendor.qti.tftp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.tftp.rc \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/msm_irqbalance.conf:$(TARGET_COPY_OUT_VENDOR)/etc/msm_irqbalance.conf \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3T_vstab_db_1080p_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3T_vstab_db_1080p_video_0.config \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3T_vstab_db_1080p_video_1.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3T_vstab_db_1080p_video_1.config \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3T_vstab_db_720p_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3T_vstab_db_720p_video_0.config \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3T_vstab_db_720p_video_1.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3T_vstab_db_720p_video_1.config \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3_vstab_db_1080p_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3_vstab_db_1080p_video_0.config \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3_vstab_db_1080p_video_1.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3_vstab_db_1080p_video_1.config \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3_vstab_db_720p_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3_vstab_db_720p_video_0.config \
-    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3_vstab_db_720p_video_1.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3_vstab_db_720p_video_1.config \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/perf/commonresourceconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/commonresourceconfigs.xml \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/perf/perf-profile0.conf:$(TARGET_COPY_OUT_VENDOR)/etc/perf/perf-profile0.conf \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/perf/perf-profile1.conf:$(TARGET_COPY_OUT_VENDOR)/etc/perf/perf-profile1.conf \
@@ -93,19 +77,16 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/egl/libQTapGLES.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libQTapGLES.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/egl/libq3dtools_adreno.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libq3dtools_adreno.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/egl/libq3dtools_esx.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libq3dtools_esx.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/hw/camera.msm8996.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/camera.msm8996.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/hw/gatekeeper.msm8996.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/gatekeeper.msm8996.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/hw/keystore.msm8996.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/keystore.msm8996.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/hw/sound_trigger.primary.msm8996.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/sound_trigger.primary.msm8996.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/hw/vulkan.msm8996.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vulkan.msm8996.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libC2D2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libC2D2.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libCB.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCB.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libFNVfbEngineHAL.so:$(TARGET_COPY_OUT_VENDOR)/lib/libFNVfbEngineHAL.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libOpenCL.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOpenCL.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libQSEEComAPI.so:$(TARGET_COPY_OUT_VENDOR)/lib/libQSEEComAPI.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libRSDriver_adreno.so:$(TARGET_COPY_OUT_VENDOR)/lib/libRSDriver_adreno.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libSensorManagerHAL.so:$(TARGET_COPY_OUT_VENDOR)/lib/libSensorManagerHAL.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libSonyIMX298PdafLibrary.so:$(TARGET_COPY_OUT_VENDOR)/lib/libSonyIMX298PdafLibrary.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/lib_oneplus_facebeauty.so:$(TARGET_COPY_OUT_VENDOR)/lib/lib_oneplus_facebeauty.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/lib_oneplus_md.so:$(TARGET_COPY_OUT_VENDOR)/lib/lib_oneplus_md.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/lib_oneplus_watermark.so:$(TARGET_COPY_OUT_VENDOR)/lib/lib_oneplus_watermark.so \
@@ -125,150 +106,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libbccQTI.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbccQTI.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libc2d30_bltlib.so:$(TARGET_COPY_OUT_VENDOR)/lib/libc2d30_bltlib.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libcdsprpc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcdsprpc.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_1640x924_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_1640x924_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_1640x924_30fps_preview_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_1640x924_30fps_preview_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_1640x924_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_1640x924_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_1640x924_30fps_video_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_1640x924_30fps_video_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_3280x1846_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_3280x1846_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_3280x1846_30fps_preview_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_3280x1846_30fps_preview_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_3280x1846_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_3280x1846_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_3280x1846_30fps_video_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_3280x1846_30fps_video_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_3280x2464_30fps_facebeauty.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_3280x2464_30fps_facebeauty.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_3280x2464_30fps_facebeauty_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_3280x2464_30fps_facebeauty_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_3280x2464_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_3280x2464_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_3280x2464_30fps_preview_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_3280x2464_30fps_preview_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_3280x2464_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_3280x2464_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_3a_3280x2464_30fps_video_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_3a_3280x2464_30fps_video_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_common.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_common.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_cpp_1640x924_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_cpp_1640x924_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_cpp_1640x924_30fps_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_cpp_1640x924_30fps_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_cpp_1640x924_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_cpp_1640x924_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_cpp_3280x1846_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_cpp_3280x1846_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_cpp_3280x1846_30fps_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_cpp_3280x1846_30fps_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_cpp_3280x1846_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_cpp_3280x1846_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_cpp_3280x2464_30fps_facebeauty.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_cpp_3280x2464_30fps_facebeauty.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_cpp_3280x2464_30fps_nomultiframe.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_cpp_3280x2464_30fps_nomultiframe.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_cpp_3280x2464_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_cpp_3280x2464_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_cpp_3280x2464_30fps_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_cpp_3280x2464_30fps_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_cpp_3280x2464_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_cpp_3280x2464_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_1640x924_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_1640x924_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_1640x924_30fps_preview_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_1640x924_30fps_preview_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_1640x924_30fps_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_1640x924_30fps_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_1640x924_30fps_snapshot_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_1640x924_30fps_snapshot_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_1640x924_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_1640x924_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_1640x924_30fps_video_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_1640x924_30fps_video_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x1846_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x1846_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x1846_30fps_preview_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x1846_30fps_preview_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x1846_30fps_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x1846_30fps_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x1846_30fps_snapshot_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x1846_30fps_snapshot_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x1846_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x1846_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x1846_30fps_video_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x1846_30fps_video_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x2464_30fps_facebeauty.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x2464_30fps_facebeauty.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x2464_30fps_facebeauty_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x2464_30fps_facebeauty_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x2464_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x2464_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x2464_30fps_preview_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x2464_30fps_preview_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x2464_30fps_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x2464_30fps_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x2464_30fps_snapshot_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x2464_30fps_snapshot_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x2464_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x2464_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_isp_3280x2464_30fps_video_x3.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_isp_3280x2464_30fps_video_x3.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx179_postproc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx179_postproc.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_3a_HDR.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_3a_HDR.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_3a_HDR_s.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_3a_HDR_s.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_3a_clearshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_3a_clearshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_3a_clearshot_s.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_3a_clearshot_s.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_3a_panorama.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_3a_panorama.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_3a_panorama_s.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_3a_panorama_s.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_4K_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_4K_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_4K_preview_s.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_4K_preview_s.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_4K_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_4K_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_4K_video_s.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_4K_video_s.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_common.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_common.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_common_60fps.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_common_60fps.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_common_clearshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_common_clearshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_common_manual.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_common_manual.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_hfr_120.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_hfr_120.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_hfr_60.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_hfr_60.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_hfr_90.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_hfr_90.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_panorama_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_panorama_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_panorama_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_panorama_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_snapshot_clearshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_snapshot_clearshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_snapshot_flash.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_snapshot_flash.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_snapshot_hdr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_snapshot_hdr.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_snapshot_manual.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_snapshot_manual.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_snapshot_nomultiframe.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_snapshot_nomultiframe.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_video_4k.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_video_4k.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_cpp_video_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_cpp_video_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_default_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_default_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_default_preview_s.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_default_preview_s.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_default_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_default_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_default_video_s.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_default_video_s.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_hfr_120.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_hfr_120.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_hfr_120_3a.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_hfr_120_3a.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_hfr_120_3a_s.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_hfr_120_3a_s.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_hfr_60.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_hfr_60.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_hfr_60_3a.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_hfr_60_3a.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_hfr_60_3a_s.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_hfr_60_3a_s.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_hfr_90.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_hfr_90.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_hfr_90_3a.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_hfr_90_3a.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_hfr_90_3a_s.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_hfr_90_3a_s.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_isp_panorama.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_isp_panorama.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_postproc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_postproc.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_zsl_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_zsl_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_zsl_preview_s.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_zsl_preview_s.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_zsl_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_zsl_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_imx298_zsl_video_s.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_imx298_zsl_video_s.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_common.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_common.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_cpp_hfr_120.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_cpp_hfr_120.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_cpp_hfr_60.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_cpp_hfr_60.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_cpp_hfr_90.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_cpp_hfr_90.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_cpp_liveshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_cpp_liveshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_cpp_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_cpp_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_cpp_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_cpp_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_cpp_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_cpp_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_default_preview_bu64297.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_default_preview_bu64297.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_default_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_default_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_default_video_bu64297.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_default_video_bu64297.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_hfr_120.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_hfr_120.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_hfr_120_bu64297.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_hfr_120_bu64297.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_hfr_60.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_hfr_60.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_hfr_60_bu64297.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_hfr_60_bu64297.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_hfr_90.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_hfr_90.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_hfr_90_bu64297.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_hfr_90_bu64297.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_postproc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_postproc.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_zsl_preview_bu64297.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_zsl_preview_bu64297.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8_zsl_video_bu64297.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8_zsl_video_bu64297.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_3a_2304x1728_30fps_face_unlock.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_3a_2304x1728_30fps_face_unlock.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_3a_2304x1728_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_3a_2304x1728_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_3a_2304x1728_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_3a_2304x1728_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_3a_4608x3456_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_3a_4608x3456_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_3a_4608x3456_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_3a_4608x3456_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_common_2304x1728.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_common_2304x1728.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_common_4608x3456.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_common_4608x3456.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_cpp_2304x1728_30fps_liveshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_cpp_2304x1728_30fps_liveshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_cpp_2304x1728_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_cpp_2304x1728_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_cpp_2304x1728_30fps_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_cpp_2304x1728_30fps_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_cpp_2304x1728_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_cpp_2304x1728_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_cpp_4608x3456_30fps_liveshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_cpp_4608x3456_30fps_liveshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_cpp_4608x3456_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_cpp_4608x3456_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_cpp_4608x3456_30fps_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_cpp_4608x3456_30fps_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_cpp_4608x3456_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_cpp_4608x3456_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_isp_2304x1728_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_isp_2304x1728_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_isp_2304x1728_30fps_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_isp_2304x1728_30fps_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_isp_2304x1728_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_isp_2304x1728_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_isp_4608x3456_30fps_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_isp_4608x3456_30fps_preview.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_isp_4608x3456_30fps_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_isp_4608x3456_30fps_snapshot.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_isp_4608x3456_30fps_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_isp_4608x3456_30fps_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libchromatix_s5k3p8sp_postproc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_s5k3p8sp_postproc.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libfastcvadsp_stub.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfastcvadsp_stub.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libfastcvopt.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfastcvopt.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libflash_pmic.so:$(TARGET_COPY_OUT_VENDOR)/lib/libflash_pmic.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libgsl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgsl.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libhdr_tm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhdr_tm.so \
@@ -277,144 +114,11 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libjpegehw.so:$(TARGET_COPY_OUT_VENDOR)/lib/libjpegehw.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libllvm-glnext.so:$(TARGET_COPY_OUT_VENDOR)/lib/libllvm-glnext.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libllvm-qcom.so:$(TARGET_COPY_OUT_VENDOR)/lib/libllvm-qcom.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmm-qcamera.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmm-qcamera.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_c2d_module.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_c2d_module.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_cpp_module.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_cpp_module.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_frame_algorithm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_frame_algorithm.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_iface_modules.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_iface_modules.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_imglib_modules.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_imglib_modules.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_is.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_is.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_isp_modules.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_isp_modules.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_mct.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_mct.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_mct_shimlayer.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_mct_shimlayer.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_pp_buf_mgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_pp_buf_mgr.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_pproc_modules.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_pproc_modules.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_q3a_core.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_q3a_core.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_sensor_modules.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_sensor_modules.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_stats_algorithm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_stats_algorithm.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera2_stats_modules.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera2_stats_modules.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_dbg.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_dbg.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_dummyalgo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_dummyalgo.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_eebinparse.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_eebinparse.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_eeprom_util.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_eeprom_util.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_eztune_module.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_eztune_module.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_facedetection_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_facedetection_lib.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_faceproc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_faceproc.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_faceproc2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_faceproc2.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_hdr_gb_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_hdr_gb_lib.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_hvx_add_constant.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_hvx_add_constant.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_hvx_grid_sum.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_hvx_grid_sum.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_hvx_zzHDR.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_hvx_zzHDR.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_imglib.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_imglib.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_imglib_faceproc_adspstub.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_imglib_faceproc_adspstub.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_imx179.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_imx179.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_imx298.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_imx298.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_interface.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_interface.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_abf47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_abf47.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_aec_bg_stats47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_aec_bg_stats47.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_bf_stats47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_bf_stats47.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_bg_stats46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_bg_stats46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_bhist_stats44.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_bhist_stats44.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_black_level47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_black_level47.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_bpc47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_bpc47.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_cac47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_cac47.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_chroma_enhan40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_chroma_enhan40.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_chroma_suppress40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_chroma_suppress40.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_clamp_encoder40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_clamp_encoder40.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_clamp_video40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_clamp_video40.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_clamp_viewfinder40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_clamp_viewfinder40.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_color_correct46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_color_correct46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_color_xform_encoder46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_color_xform_encoder46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_color_xform_video46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_color_xform_video46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_color_xform_viewfinder46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_color_xform_viewfinder46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_cs_stats46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_cs_stats46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_demosaic47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_demosaic47.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_demux40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_demux40.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_fovcrop_encoder46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_fovcrop_encoder46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_fovcrop_video46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_fovcrop_video46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_fovcrop_viewfinder46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_fovcrop_viewfinder46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_gamma44.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_gamma44.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_gic46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_gic46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_gtm46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_gtm46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_hdr46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_hdr46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_hdr_be_stats46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_hdr_be_stats46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_ihist_stats46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_ihist_stats46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_ltm47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_ltm47.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_mce40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_mce40.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_mesh_rolloff44.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_mesh_rolloff44.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_pedestal_correct46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_pedestal_correct46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_rs_stats46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_rs_stats46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_scaler_encoder46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_scaler_encoder46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_scaler_video46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_scaler_video46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_scaler_viewfinder46.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_scaler_viewfinder46.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_sce40.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_sce40.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_snr47.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_snr47.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_isp_sub_module.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_isp_sub_module.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_paaf_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_paaf_lib.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_pdaf.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_pdaf.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_pdafcamif.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_pdafcamif.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_ppbase_module.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_ppbase_module.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_quadracfa.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_quadracfa.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_s5k3p8.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_s5k3p8.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_s5k3p8sp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_s5k3p8sp.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_s5k3p8sp_m24c64s_eeprom.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_s5k3p8sp_m24c64s_eeprom.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_sony_imx179_eeprom.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_sony_imx179_eeprom.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_sony_imx298_eeprom.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_sony_imx298_eeprom.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_sw2d_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_sw2d_lib.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_thread_services.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_thread_services.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_tintless_algo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_tintless_algo.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_tintless_bg_pca_algo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_tintless_bg_pca_algo.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_tuning.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmcamera_tuning_lookup.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_tuning_lookup.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmjpeg.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmjpeg.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmjpeg_interface.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmjpeg_interface.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmqjpeg_codec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmqjpeg_codec.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libmmqjpegdma.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmqjpegdma.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmms_gyro_vstab.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmms_gyro_vstab.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmms_gyro_vstab_auth.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmms_gyro_vstab_auth.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmms_hal_vstab.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmms_hal_vstab.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmms_warper_vstab.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmms_warper_vstab.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libmorpho_image_stab4.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmorpho_image_stab4.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libois_rohm_bu63165gwl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libois_rohm_bu63165gwl.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_calib3d.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_calib3d.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_carotene.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_carotene.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_core.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_core.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_face.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_face.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_features2d.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_features2d.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_flann.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_flann.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_fuzzy.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_fuzzy.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_gpu.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_gpu.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_highgui.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_highgui.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_imgcodecs.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_imgcodecs.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_imgproc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_imgproc.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_jasper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_jasper.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_jpeg.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_jpeg.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_ml.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_ml.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_objdetect.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_objdetect.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_openexr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_openexr.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_openxv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_openxv.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_optflow.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_optflow.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_photo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_photo.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_png.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_png.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_shape.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_shape.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_stitching.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_stitching.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_structure_light.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_structure_light.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_superpixel.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_superpixel.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_superres.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_superres.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_surface_matching.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_surface_matching.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_tiff.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_tiff.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_ts.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_ts.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_video.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_videoio.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_videoio.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_videostab.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_videostab.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_world.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_world.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_xfeatures2d.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_xfeatures2d.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_ximgproc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_ximgproc.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_xobjdetect.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_xobjdetect.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_xphoto.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_xphoto.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libop_zlib.so:$(TARGET_COPY_OUT_VENDOR)/lib/libop_zlib.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libopcamera_crypt.so:$(TARGET_COPY_OUT_VENDOR)/lib/libopcamera_crypt.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/libopcamera_native_modules.so:$(TARGET_COPY_OUT_VENDOR)/lib/libopcamera_native_modules.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libperfgluelayer.so:$(TARGET_COPY_OUT_VENDOR)/lib/libperfgluelayer.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libpn548ad_fw.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpn548ad_fw.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/libqti-perfd-client.so:$(TARGET_COPY_OUT_VENDOR)/lib/libqti-perfd-client.so \
@@ -441,10 +145,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/rfsa/adsp/libadsp_hvx_zzhdr_RGGB.so:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/libadsp_hvx_zzhdr_RGGB.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/rfsa/adsp/libapps_mem_heap.so:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/libapps_mem_heap.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/rfsa/adsp/libdspCV_skel.so:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/libdspCV_skel.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/rfsa/adsp/libfastcvadsp.so:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/libfastcvadsp.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/rfsa/adsp/libfastcvadsp_skel.so:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/libfastcvadsp_skel.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/rfsa/adsp/libmorpho_image_stabilizer4_hvx_skel.so:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/libmorpho_image_stabilizer4_hvx_skel.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib/rfsa/adsp/libmorpho_video_denoiser_hvx_skel.so:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/libmorpho_video_denoiser_hvx_skel.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/rfsa/adsp/libscveBlobDescriptor_skel.so:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/libscveBlobDescriptor_skel.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/rfsa/adsp/libscveObjectSegmentation_skel.so:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/libscveObjectSegmentation_skel.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib/rfsa/adsp/libscveT2T_skel.so:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/libscveT2T_skel.so \
@@ -488,8 +188,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/oneplus3/proprietary/vendor/lib64/libdisp-aba.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisp-aba.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib64/libdrmfs.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdrmfs.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib64/libdrmtime.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdrmtime.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib64/libfastcvadsp_stub.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfastcvadsp_stub.so \
-    vendor/oneplus/oneplus3/proprietary/vendor/lib64/libfastcvopt.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfastcvopt.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib64/libgsl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgsl.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib64/libhdr_tm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhdr_tm.so \
     vendor/oneplus/oneplus3/proprietary/vendor/lib64/libllvm-glnext.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libllvm-glnext.so \
@@ -575,6 +273,13 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/oneplus3/proprietary/system_ext/etc/permissions/qti_libpermissions.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qti_libpermissions.xml \
     vendor/oneplus/oneplus3/proprietary/system_ext/etc/permissions/qti_permissions.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qti_permissions.xml \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/cacert_location.pem:$(TARGET_COPY_OUT_VENDOR)/etc/cacert_location.pem \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/camera_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/camera_config.xml \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/csidtg_camera.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/csidtg_camera.xml \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/csidtg_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/csidtg_chromatix.xml \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/imx179_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/imx179_chromatix.xml \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/imx298_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/imx298_chromatix.xml \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/s5k3p8_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/s5k3p8_chromatix.xml \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/camera/s5k3p8sp_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/s5k3p8sp_chromatix.xml \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/cne/wqeclient/ATT/ATT_profile1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cne/wqeclient/ATT/ATT_profile1.xml \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/cne/wqeclient/ATT/ATT_profile2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cne/wqeclient/ATT/ATT_profile2.xml \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/cne/wqeclient/ATT/ATT_profile3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cne/wqeclient/ATT/ATT_profile3.xml \
@@ -607,6 +312,14 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/init/dpmQmiMgr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dpmQmiMgr.rc \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/init/netmgrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/netmgrd.rc \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/init/qcrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qcrild.rc \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3T_vstab_db_1080p_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3T_vstab_db_1080p_video_0.config \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3T_vstab_db_1080p_video_1.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3T_vstab_db_1080p_video_1.config \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3T_vstab_db_720p_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3T_vstab_db_720p_video_0.config \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3T_vstab_db_720p_video_1.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3T_vstab_db_720p_video_1.config \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3_vstab_db_1080p_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3_vstab_db_1080p_video_0.config \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3_vstab_db_1080p_video_1.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3_vstab_db_1080p_video_1.config \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3_vstab_db_720p_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3_vstab_db_720p_video_0.config \
+    vendor/oneplus/oneplus3/proprietary/vendor/etc/oneplus3_vstab_db_720p_video_1.config:$(TARGET_COPY_OUT_VENDOR)/etc/oneplus3_vstab_db_720p_video_1.config \
     vendor/oneplus/oneplus3/proprietary/vendor/etc/xtra_root_cert.pem:$(TARGET_COPY_OUT_VENDOR)/etc/xtra_root_cert.pem \
     vendor/oneplus/oneplus3/proprietary/vendor/firmware/a530_gpmu.fw2:$(TARGET_COPY_OUT_VENDOR)/firmware/a530_gpmu.fw2 \
     vendor/oneplus/oneplus3/proprietary/vendor/firmware/a530_pfp.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/a530_pfp.fw \
@@ -646,10 +359,13 @@ PRODUCT_PACKAGES += \
     libmmosal \
     libmmparser_lite \
     libOmxMux \
+    libOpenCL \
     libconfigdb \
     libdiag \
     libdsi_netctrl \
     libdsutils \
+    libfastcvadsp_stub \
+    libfastcvopt \
     libidl \
     libmdmdetect \
     libnetmgr \
@@ -675,8 +391,286 @@ PRODUCT_PACKAGES += \
     vendor.qti.gnss@2.0 \
     vendor.qti.gnss@2.1 \
     vendor.qti.gnss@3.0 \
+    camera.msm8996 \
     libOmxVpp \
+    libSonyIMX298PdafLibrary \
+    libchromatix_imx179_3a_1640x924_30fps_preview \
+    libchromatix_imx179_3a_1640x924_30fps_preview_x3 \
+    libchromatix_imx179_3a_1640x924_30fps_video \
+    libchromatix_imx179_3a_1640x924_30fps_video_x3 \
+    libchromatix_imx179_3a_3280x1846_30fps_preview \
+    libchromatix_imx179_3a_3280x1846_30fps_preview_x3 \
+    libchromatix_imx179_3a_3280x1846_30fps_video \
+    libchromatix_imx179_3a_3280x1846_30fps_video_x3 \
+    libchromatix_imx179_3a_3280x2464_30fps_facebeauty \
+    libchromatix_imx179_3a_3280x2464_30fps_facebeauty_x3 \
+    libchromatix_imx179_3a_3280x2464_30fps_preview \
+    libchromatix_imx179_3a_3280x2464_30fps_preview_x3 \
+    libchromatix_imx179_3a_3280x2464_30fps_video \
+    libchromatix_imx179_3a_3280x2464_30fps_video_x3 \
+    libchromatix_imx179_common \
+    libchromatix_imx179_cpp_1640x924_30fps_preview \
+    libchromatix_imx179_cpp_1640x924_30fps_snapshot \
+    libchromatix_imx179_cpp_1640x924_30fps_video \
+    libchromatix_imx179_cpp_3280x1846_30fps_preview \
+    libchromatix_imx179_cpp_3280x1846_30fps_snapshot \
+    libchromatix_imx179_cpp_3280x1846_30fps_video \
+    libchromatix_imx179_cpp_3280x2464_30fps_facebeauty \
+    libchromatix_imx179_cpp_3280x2464_30fps_nomultiframe \
+    libchromatix_imx179_cpp_3280x2464_30fps_preview \
+    libchromatix_imx179_cpp_3280x2464_30fps_snapshot \
+    libchromatix_imx179_cpp_3280x2464_30fps_video \
+    libchromatix_imx179_isp_1640x924_30fps_preview \
+    libchromatix_imx179_isp_1640x924_30fps_preview_x3 \
+    libchromatix_imx179_isp_1640x924_30fps_snapshot \
+    libchromatix_imx179_isp_1640x924_30fps_snapshot_x3 \
+    libchromatix_imx179_isp_1640x924_30fps_video \
+    libchromatix_imx179_isp_1640x924_30fps_video_x3 \
+    libchromatix_imx179_isp_3280x1846_30fps_preview \
+    libchromatix_imx179_isp_3280x1846_30fps_preview_x3 \
+    libchromatix_imx179_isp_3280x1846_30fps_snapshot \
+    libchromatix_imx179_isp_3280x1846_30fps_snapshot_x3 \
+    libchromatix_imx179_isp_3280x1846_30fps_video \
+    libchromatix_imx179_isp_3280x1846_30fps_video_x3 \
+    libchromatix_imx179_isp_3280x2464_30fps_facebeauty \
+    libchromatix_imx179_isp_3280x2464_30fps_facebeauty_x3 \
+    libchromatix_imx179_isp_3280x2464_30fps_preview \
+    libchromatix_imx179_isp_3280x2464_30fps_preview_x3 \
+    libchromatix_imx179_isp_3280x2464_30fps_snapshot \
+    libchromatix_imx179_isp_3280x2464_30fps_snapshot_x3 \
+    libchromatix_imx179_isp_3280x2464_30fps_video \
+    libchromatix_imx179_isp_3280x2464_30fps_video_x3 \
+    libchromatix_imx179_postproc \
+    libchromatix_imx298_3a_HDR \
+    libchromatix_imx298_3a_HDR_s \
+    libchromatix_imx298_3a_clearshot \
+    libchromatix_imx298_3a_clearshot_s \
+    libchromatix_imx298_3a_panorama \
+    libchromatix_imx298_3a_panorama_s \
+    libchromatix_imx298_4K_preview \
+    libchromatix_imx298_4K_preview_s \
+    libchromatix_imx298_4K_video \
+    libchromatix_imx298_4K_video_s \
+    libchromatix_imx298_common \
+    libchromatix_imx298_common_60fps \
+    libchromatix_imx298_common_clearshot \
+    libchromatix_imx298_common_manual \
+    libchromatix_imx298_cpp_hfr_120 \
+    libchromatix_imx298_cpp_hfr_60 \
+    libchromatix_imx298_cpp_hfr_90 \
+    libchromatix_imx298_cpp_panorama_preview \
+    libchromatix_imx298_cpp_panorama_snapshot \
+    libchromatix_imx298_cpp_preview \
+    libchromatix_imx298_cpp_snapshot \
+    libchromatix_imx298_cpp_snapshot_clearshot \
+    libchromatix_imx298_cpp_snapshot_flash \
+    libchromatix_imx298_cpp_snapshot_hdr \
+    libchromatix_imx298_cpp_snapshot_manual \
+    libchromatix_imx298_cpp_snapshot_nomultiframe \
+    libchromatix_imx298_cpp_video \
+    libchromatix_imx298_cpp_video_4k \
+    libchromatix_imx298_cpp_video_preview \
+    libchromatix_imx298_default_preview \
+    libchromatix_imx298_default_preview_s \
+    libchromatix_imx298_default_video \
+    libchromatix_imx298_default_video_s \
+    libchromatix_imx298_hfr_120 \
+    libchromatix_imx298_hfr_120_3a \
+    libchromatix_imx298_hfr_120_3a_s \
+    libchromatix_imx298_hfr_60 \
+    libchromatix_imx298_hfr_60_3a \
+    libchromatix_imx298_hfr_60_3a_s \
+    libchromatix_imx298_hfr_90 \
+    libchromatix_imx298_hfr_90_3a \
+    libchromatix_imx298_hfr_90_3a_s \
+    libchromatix_imx298_isp_panorama \
+    libchromatix_imx298_postproc \
+    libchromatix_imx298_preview \
+    libchromatix_imx298_snapshot \
+    libchromatix_imx298_video \
+    libchromatix_imx298_zsl_preview \
+    libchromatix_imx298_zsl_preview_s \
+    libchromatix_imx298_zsl_video \
+    libchromatix_imx298_zsl_video_s \
+    libchromatix_s5k3p8_common \
+    libchromatix_s5k3p8_cpp_hfr_120 \
+    libchromatix_s5k3p8_cpp_hfr_60 \
+    libchromatix_s5k3p8_cpp_hfr_90 \
+    libchromatix_s5k3p8_cpp_liveshot \
+    libchromatix_s5k3p8_cpp_preview \
+    libchromatix_s5k3p8_cpp_snapshot \
+    libchromatix_s5k3p8_cpp_video \
+    libchromatix_s5k3p8_default_preview_bu64297 \
+    libchromatix_s5k3p8_default_video \
+    libchromatix_s5k3p8_default_video_bu64297 \
+    libchromatix_s5k3p8_hfr_120 \
+    libchromatix_s5k3p8_hfr_120_bu64297 \
+    libchromatix_s5k3p8_hfr_60 \
+    libchromatix_s5k3p8_hfr_60_bu64297 \
+    libchromatix_s5k3p8_hfr_90 \
+    libchromatix_s5k3p8_hfr_90_bu64297 \
+    libchromatix_s5k3p8_postproc \
+    libchromatix_s5k3p8_preview \
+    libchromatix_s5k3p8_snapshot \
+    libchromatix_s5k3p8_zsl_preview_bu64297 \
+    libchromatix_s5k3p8_zsl_video_bu64297 \
+    libchromatix_s5k3p8sp_3a_2304x1728_30fps_face_unlock \
+    libchromatix_s5k3p8sp_3a_2304x1728_30fps_preview \
+    libchromatix_s5k3p8sp_3a_2304x1728_30fps_video \
+    libchromatix_s5k3p8sp_3a_4608x3456_30fps_preview \
+    libchromatix_s5k3p8sp_3a_4608x3456_30fps_video \
+    libchromatix_s5k3p8sp_common_2304x1728 \
+    libchromatix_s5k3p8sp_common_4608x3456 \
+    libchromatix_s5k3p8sp_cpp_2304x1728_30fps_liveshot \
+    libchromatix_s5k3p8sp_cpp_2304x1728_30fps_preview \
+    libchromatix_s5k3p8sp_cpp_2304x1728_30fps_snapshot \
+    libchromatix_s5k3p8sp_cpp_2304x1728_30fps_video \
+    libchromatix_s5k3p8sp_cpp_4608x3456_30fps_liveshot \
+    libchromatix_s5k3p8sp_cpp_4608x3456_30fps_preview \
+    libchromatix_s5k3p8sp_cpp_4608x3456_30fps_snapshot \
+    libchromatix_s5k3p8sp_cpp_4608x3456_30fps_video \
+    libchromatix_s5k3p8sp_isp_2304x1728_30fps_preview \
+    libchromatix_s5k3p8sp_isp_2304x1728_30fps_snapshot \
+    libchromatix_s5k3p8sp_isp_2304x1728_30fps_video \
+    libchromatix_s5k3p8sp_isp_4608x3456_30fps_preview \
+    libchromatix_s5k3p8sp_isp_4608x3456_30fps_snapshot \
+    libchromatix_s5k3p8sp_isp_4608x3456_30fps_video \
+    libchromatix_s5k3p8sp_postproc \
+    libmm-qcamera \
+    libmmcamera2_c2d_module \
+    libmmcamera2_cpp_module \
+    libmmcamera2_frame_algorithm \
+    libmmcamera2_iface_modules \
+    libmmcamera2_imglib_modules \
+    libmmcamera2_is \
+    libmmcamera2_isp_modules \
+    libmmcamera2_mct \
+    libmmcamera2_mct_shimlayer \
+    libmmcamera2_pp_buf_mgr \
+    libmmcamera2_pproc_modules \
+    libmmcamera2_q3a_core \
+    libmmcamera2_sensor_modules \
+    libmmcamera2_stats_algorithm \
+    libmmcamera2_stats_modules \
+    libmmcamera_dbg \
+    libmmcamera_dummyalgo \
+    libmmcamera_eebinparse \
+    libmmcamera_eeprom_util \
+    libmmcamera_eztune_module \
+    libmmcamera_facedetection_lib \
+    libmmcamera_faceproc \
+    libmmcamera_faceproc2 \
+    libmmcamera_hdr_gb_lib \
+    libmmcamera_hvx_add_constant \
+    libmmcamera_hvx_grid_sum \
+    libmmcamera_hvx_zzHDR \
+    libmmcamera_imglib \
+    libmmcamera_imglib_faceproc_adspstub \
+    libmmcamera_imx179 \
+    libmmcamera_imx298 \
+    libmmcamera_interface \
+    libmmcamera_isp_abf47 \
+    libmmcamera_isp_aec_bg_stats47 \
+    libmmcamera_isp_bf_stats47 \
+    libmmcamera_isp_bg_stats46 \
+    libmmcamera_isp_bhist_stats44 \
+    libmmcamera_isp_black_level47 \
+    libmmcamera_isp_bpc47 \
+    libmmcamera_isp_cac47 \
+    libmmcamera_isp_chroma_enhan40 \
+    libmmcamera_isp_chroma_suppress40 \
+    libmmcamera_isp_clamp_encoder40 \
+    libmmcamera_isp_clamp_video40 \
+    libmmcamera_isp_clamp_viewfinder40 \
+    libmmcamera_isp_color_correct46 \
+    libmmcamera_isp_color_xform_encoder46 \
+    libmmcamera_isp_color_xform_video46 \
+    libmmcamera_isp_color_xform_viewfinder46 \
+    libmmcamera_isp_cs_stats46 \
+    libmmcamera_isp_demosaic47 \
+    libmmcamera_isp_demux40 \
+    libmmcamera_isp_fovcrop_encoder46 \
+    libmmcamera_isp_fovcrop_video46 \
+    libmmcamera_isp_fovcrop_viewfinder46 \
+    libmmcamera_isp_gamma44 \
+    libmmcamera_isp_gic46 \
+    libmmcamera_isp_gtm46 \
+    libmmcamera_isp_hdr46 \
+    libmmcamera_isp_hdr_be_stats46 \
+    libmmcamera_isp_ihist_stats46 \
+    libmmcamera_isp_linearization40 \
+    libmmcamera_isp_ltm47 \
+    libmmcamera_isp_mce40 \
+    libmmcamera_isp_mesh_rolloff44 \
+    libmmcamera_isp_pedestal_correct46 \
+    libmmcamera_isp_rs_stats46 \
+    libmmcamera_isp_scaler_encoder46 \
+    libmmcamera_isp_scaler_video46 \
+    libmmcamera_isp_scaler_viewfinder46 \
+    libmmcamera_isp_sce40 \
+    libmmcamera_isp_snr47 \
+    libmmcamera_isp_sub_module \
+    libmmcamera_paaf_lib \
+    libmmcamera_pdaf \
+    libmmcamera_pdafcamif \
+    libmmcamera_ppbase_module \
+    libmmcamera_quadracfa \
+    libmmcamera_s5k3p8 \
+    libmmcamera_s5k3p8sp \
+    libmmcamera_s5k3p8sp_m24c64s_eeprom \
+    libmmcamera_sony_imx179_eeprom \
+    libmmcamera_sony_imx298_eeprom \
+    libmmcamera_sw2d_lib \
+    libmmcamera_thread_services \
+    libmmcamera_tintless_algo \
+    libmmcamera_tintless_bg_pca_algo \
+    libmmcamera_tuning \
+    libmmcamera_tuning_lookup \
     libmmosal_proprietary \
+    libmms_gyro_vstab \
+    libmms_gyro_vstab_auth \
+    libmms_hal_vstab \
+    libmms_warper_vstab \
+    libmorpho_image_stab4 \
+    libop_calib3d \
+    libop_carotene \
+    libop_core \
+    libop_face \
+    libop_features2d \
+    libop_flann \
+    libop_fuzzy \
+    libop_gpu \
+    libop_highgui \
+    libop_imgcodecs \
+    libop_imgproc \
+    libop_jasper \
+    libop_jpeg \
+    libop_ml \
+    libop_objdetect \
+    libop_openexr \
+    libop_openxv \
+    libop_optflow \
+    libop_photo \
+    libop_png \
+    libop_shape \
+    libop_stitching \
+    libop_structure_light \
+    libop_superpixel \
+    libop_superres \
+    libop_surface_matching \
+    libop_tiff \
+    libop_ts \
+    libop_video \
+    libop_videoio \
+    libop_videostab \
+    libop_world \
+    libop_xfeatures2d \
+    libop_ximgproc \
+    libop_xobjdetect \
+    libop_xphoto \
+    libop_zlib \
+    libopcamera_crypt \
+    libopcamera_native_modules \
     libqomx_core \
     libqomx_jpegdec \
     libqomx_jpegenc \
@@ -783,6 +777,10 @@ PRODUCT_PACKAGES += \
     vendor.qti.imsrtpservice@2.1-service-Impl \
     vendor.qti.imsrtpservice@2.1_vendor \
     vendor.qti.latency@2.0 \
+    libfastcvadsp \
+    libfastcvadsp_skel \
+    libmorpho_image_stabilizer4_hvx_skel \
+    libmorpho_video_denoiser_hvx_skel \
     libvpp_frc \
     libvpp_svc_skel \
     com.qualcomm.qti.dpm.api@1.0 \
@@ -830,6 +828,7 @@ PRODUCT_PACKAGES += \
     irsc_util \
     loc_launcher \
     lowi-server \
+    mm-qcamera-daemon \
     netmgrd \
     pm-proxy \
     pm-service \
