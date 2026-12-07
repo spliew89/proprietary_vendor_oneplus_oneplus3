@@ -270,3 +270,10 @@ android_app_import {
 	privileged: true,
 }
 
+dex_import {
+	name: "qcrilhook",
+	owner: "oneplus",
+	jars: ["proprietary/system_ext/framework/qcrilhook.jar"],
+	system_ext_specific: true,
+}
+
