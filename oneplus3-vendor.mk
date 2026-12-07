@@ -845,12 +845,6 @@ PRODUCT_PACKAGES += \
     libantradio \
     libgpustats \
     libthermalclient \
-    QtiTelephonyService \
-    SoterService \
-    datastatusnotification \
-    embms \
-    imssettings \
-    uceShimService \
     IFAAService \
     qcrilmsgtunnel \
     CneApp \
@@ -862,4 +856,7 @@ PRODUCT_PACKAGES += \
     libFileMux \
     libmmosal \
     libmmparser_lite \
-    libOmxMux
+    libOmxMux \
+    QtiTelephonyService \
+    SoterService \
+    uceShimService
