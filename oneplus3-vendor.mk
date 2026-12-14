@@ -245,11 +245,16 @@ PRODUCT_PACKAGES += \
     lib_oneplus_facebeauty \
     lib_oneplus_md \
     lib_oneplus_watermark \
+    libacdb-fts \
+    libacdbloader \
+    libacdbrtac \
     libactuator_rohm_bu63165gwl \
+    libadiertac \
     libadm \
     libadpcmdec \
     libadsp_hvx_callback_skel \
     libadsp_hvx_stub \
+    libaudcal \
     libchromatix_imx179_3a_1640x924_30fps_preview \
     libchromatix_imx179_3a_1640x924_30fps_preview_x3 \
     libchromatix_imx179_3a_1640x924_30fps_video \
@@ -540,9 +545,13 @@ PRODUCT_PACKAGES += \
     libqomx_jpegdec \
     libqomx_jpegenc \
     libqomx_jpegenc_pipe \
+    libqtigef \
     libsmwrapper \
     libvpplibrary \
     libvqzip \
+    libqcbassboost \
+    libqcreverb \
+    libqcvirt \
     com.qualcomm.qti.ant@1.0_vendor \
     com.qualcomm.qti.dpm.api@1.0_vendor \
     com.qualcomm.qti.imscmservice@1.0 \
